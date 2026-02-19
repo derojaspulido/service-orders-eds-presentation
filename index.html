@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Orders EDS API</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Service Orders EDS API</h1>
+        <p>API REST para gestión de órdenes de estación</p>
+    </header>
+
+    <section class="card">
+        <h2>📌 Descripción del Proyecto</h2>
+        <p>
+            Backend desarrollado en Spring Boot para registrar, consultar y gestionar órdenes de servicio
+            almacenadas en PostgreSQL. Incluye validaciones, reglas de negocio, Swagger/OpenAPI,
+            logging estructurado y Spring Actuator.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>⚙️ Stack Tecnológico</h2>
+        <ul>
+            <li>Java 21</li>
+            <li>Spring Boot</li>
+            <li>Spring Data JPA / Hibernate</li>
+            <li>PostgreSQL</li>
+            <li>Spring Security</li>
+            <li>Swagger / OpenAPI</li>
+            <li>Docker & Docker Compose</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>🚀 Endpoints Principales</h2>
+        <ul>
+            <li><strong>POST</strong> /service-orders</li>
+            <li><strong>GET</strong> /service-orders/{id}</li>
+            <li><strong>GET</strong> /service-orders?stationId=&status=</li>
+            <li><strong>PATCH</strong> /service-orders/{id}/status</li>
+        </ul>
+    </section>
+
+    <section class="card links">
+        <h2>🔗 Enlaces Útiles</h2>
+        <button onclick="openSwagger()">Swagger UI</button>
+        <button onclick="openHealth()">Actuator Health</button>
+        <button onclick="openRepo()">Repositorio GitHub</button>
+    </section>
+
+    <footer>
+        <p>Proyecto de demostración técnica — Spring Boot API</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
